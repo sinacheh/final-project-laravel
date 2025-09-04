@@ -1,0 +1,70 @@
+@font-face {
+    font-family: iransans;
+    src: url(woff/IRANSansX-Regular.woff);
+}
+
+* {
+    font-family: iransans;
+}
+
+body {
+    background-image: linear-gradient(to bottom, #1CB5E0, #000046);
+}
+
+.wscsm:hover {
+    color: #fff;
+    background-color: #1CB5E0;
+}
+
+.product-cart:hover {
+    border-radius: 1.3rem;
+    transform: scale(1.05);
+    transition: 1300ms;
+}
+
+p {
+    text-align: justify;
+    text-justify: inter-word;
+    font-size: 14px;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+td,
+th {
+    text-align: center;
+
+}
+
+h2 {
+    color: #fff;
+}
+
+h6 {
+    font-weight: bolder;
+}
+
+.time {
+    font-weight: bold;
+}
+
+.teamp {
+    background-color: #fff;
+}
+
+.footer {
+    background-image: url(tehran-city-4765a3a5.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+    background-color: #4a4074;
+}
+
+.footertar {
+    color: #fff;
+    background-color: #1f1939;
+
+}

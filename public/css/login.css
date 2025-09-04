@@ -1,0 +1,26 @@
+@font-face {
+    font-family: iransans;
+    src: url(woff/IRANSansX-Regular.woff);
+}
+
+* {
+    font-family: iransans;
+}
+
+body {
+    background-color: #e1e1e1;
+}
+
+.login {
+    background-color: #4a4074;
+
+}
+
+.container,
+.form-text {
+    color: #e1e1e1;
+}
+
+.Hwhy {
+    color: white !important;
+}

@@ -1,0 +1,78 @@
+@font-face {
+	font-family: WShabnam;
+	font-weight: normal;
+	src: url(shabnam-font-v5.0.1/Shabnam.ttf);
+}
+
+@font-face {
+	font-family: WShabnam;
+	font-weight: bold;
+	src: url(shabnam-font-v5.0.1/Shabnam-Bold.ttf);
+}
+
+@font-face {
+	font-family: WShabnam;
+	font-weight: 100;
+	src: url(shabnam-font-v5.0.1/Shabnam-Thin.ttf);
+}
+
+@font-face {
+	font-family: WShabnam;
+	font-weight: 300;
+	src: url(shabnam-font-v5.0.1/Shabnam-Light.ttf);
+}
+
+@font-face {
+	font-family: WShabnam;
+	font-weight: 500;
+	src: url(shabnam-font-v5.0.1/Shabnam-Medium.ttf);
+}
+
+.bi {
+	display: inline-block;
+	line-height: 0;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:focus {
+	outline: 0;
+}
+
+.text-justify {
+	text-align: justify;
+}
+
+body {
+	background: #ffffff url(images/adminbg.svg) no-repeat top left / auto 100% fixed;
+	font-family: WShabnam;
+}
+
+#panel-sidebar {
+	z-index: 1;
+}
+
+#panel-sidebar .date {
+	background-size: cover;
+	text-shadow: 1px 1px 0px #000;
+	background-image: url(images/panel-winter.png);
+}
+
+/* مرکز چین کردن سایدبار داخل کارت */
+.card-body {
+  max-width: 50%;
+  margin: 0 auto;
+}
+
+/* اختیاری: حذف پس‌زمینه رنگی سایدبار */
+.date {
+  background: none !important;
+  text-shadow: none !important;
+}
+
+/* حذف کامل سایدبار اصلی اگر هنوز توی صفحه بود */
+#panel-sidebar {
+  display: none !important;
+}
